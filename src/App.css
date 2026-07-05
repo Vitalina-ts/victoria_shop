@@ -15,3 +15,66 @@ button {
     color: rgb(33, 8, 17);
    
 }
+
+.product-page {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.product-page img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.product-page h2 {
+  margin-top: 20px;
+  font-size: 28px;
+}
+
+.product-page p {
+  margin: 10px 0;
+  font-size: 16px;
+  color: #555;
+}
+
+.product-page .price {
+  font-size: 22px;
+  font-weight: bold;
+  color: #000;
+}
+
+.product-page button {
+  margin-top: 20px;
+  padding: 10px 24px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  background-color: #222;
+  color: #fff;
+}
+
+.product-page button:hover {
+  background-color: #444;
+  
+}
+
+.product-page {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+  position: relative;
+}
+
+.back-button {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  margin-top: 0;
+}
