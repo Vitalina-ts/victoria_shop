@@ -1,0 +1,21 @@
+.Holder {
+    background-color: #f3d3f9;
+    padding: 20px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+}
+
+nav a.active {
+    color: white;
+    font-weight: bold;
+}

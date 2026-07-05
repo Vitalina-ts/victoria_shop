@@ -1,0 +1,20 @@
+import data from "../../data/data";
+import "./Product.css";
+
+export default function Product({ catalog }) {
+  const products = data[catalog];
+
+  return (
+    <div className="products">
+      {products.map((item) => (
+        <div className="product-card" key={item.id}>
+          <img src={item.image} alt={item.name} />
+          <h3>{item.name}</h3>
+          <p>{item.description}</p>
+          <p className="price">${item.price}</p>
+          <button>Add to card </button>
+        </div>
+      ))}
+    </div>
+  );
+}

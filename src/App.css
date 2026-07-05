@@ -1,0 +1,17 @@
+.home-logo {
+    display: block;
+    margin: 20px auto;
+    width: 700px;
+}
+
+.main-text {
+    text-align: center;
+    font-size: 50px;
+    margin-top: 20px;
+}
+
+button {
+    background-color: #f5bef5;
+    color: rgb(33, 8, 17);
+   
+}
