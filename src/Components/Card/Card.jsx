@@ -1,5 +1,5 @@
 import { useCart } from "../../context/CartContext";
-
+import "./Card.css";
 export default function Card() {
   const { cart, removeFromCart, updateQty, total } = useCart();
 

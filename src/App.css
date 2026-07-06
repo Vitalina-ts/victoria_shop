@@ -1,3 +1,6 @@
+body {
+  margin: 0;
+}
 .home-logo {
     display: block;
     margin: 20px auto;

@@ -17,7 +17,12 @@ export default function Product({ catalog }) {
                 <p>{item.description}</p>
                 <p className="price">${item.price}</p>
             </Link>
-            <button onClick={() => addToCart(item)}>Add to cart</button>
+            <button 
+              onClick={() => {
+                addToCart(item);
+                alert(`${item.name} додано в кошик`);
+              }}
+            >Add to cart</button>
         </div>
       ))}
     </div>

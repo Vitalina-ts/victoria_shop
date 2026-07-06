@@ -2,9 +2,11 @@ import { NavLink, Link } from "react-router-dom";
 import "./Holder.css";
 import { useState, useMemo } from "react";
 import data from "../../data/data";
+import { useAuth } from "../../context/AuthContext";
 
 export default function Holder() {
   const [text, setText] = useState("");
+  const { isAuthenticated, user, logout } = useAuth();
 
   const allProducts = useMemo(() => {
     return [
@@ -34,7 +36,15 @@ export default function Holder() {
         <NavLink to="/Sleep">Sleep</NavLink>
         <NavLink to="/Spray">Spray</NavLink>
         <NavLink to="/Lotion">Lotion</NavLink>
-        <NavLink to="/Login">Login</NavLink>
+
+        {isAuthenticated ? (
+          <>
+            <NavLink to="/profile">{user.username}</NavLink>
+            <button onClick={logout}>Logout</button>
+          </>
+        ) : (
+          <NavLink to="/Login">Login</NavLink>
+        )}
 
         <div className="search-wrapper">
           <input
