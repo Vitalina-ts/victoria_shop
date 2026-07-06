@@ -1,10 +1,11 @@
 import { Link } from "react-router-dom";
 import data from "../../data/data";
+import { useCart } from "../../context/CartContext";
 import "./Product.css";
 
 export default function Product({ catalog }) {
-  const [addToCart, setAddToCart] = useState(0);
   const products = data[catalog];
+  const { addToCart } = useCart();
 
   return (
     <div className="products">
@@ -16,7 +17,7 @@ export default function Product({ catalog }) {
                 <p>{item.description}</p>
                 <p className="price">${item.price}</p>
             </Link>
-            <button onClick={() => {setAddToCart(addToCart + 1)}}>Add to cart</button>
+            <button onClick={() => addToCart(item)}>Add to cart</button>
         </div>
       ))}
     </div>
