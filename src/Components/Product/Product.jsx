@@ -16,7 +16,6 @@ export default function Product({ catalog }) {
                 <p className="price">${item.price}</p>
             </Link>
             <button>Add to cart</button>
-            <button onClick={() => navigate(-1)}>Back</button>
         </div>
       ))}
     </div>
