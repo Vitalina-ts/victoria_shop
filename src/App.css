@@ -78,3 +78,36 @@ button {
   right: 20px;
   margin-top: 0;
 }
+.profile-container {
+  display: flex;
+  gap: 30px;
+  padding: 30px;
+  min-height: 70vh;
+}
+
+.profile-card {
+  width: 300px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.profile-card h2 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.profile-card p {
+  margin: 12px 0;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 8px;
+}
+
+.profile-content {
+  flex: 1;
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}

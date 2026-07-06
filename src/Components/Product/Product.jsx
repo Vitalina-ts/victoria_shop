@@ -3,6 +3,7 @@ import data from "../../data/data";
 import "./Product.css";
 
 export default function Product({ catalog }) {
+  const [addToCart, setAddToCart] = useState(0);
   const products = data[catalog];
 
   return (
@@ -15,7 +16,7 @@ export default function Product({ catalog }) {
                 <p>{item.description}</p>
                 <p className="price">${item.price}</p>
             </Link>
-            <button>Add to cart</button>
+            <button onClick={() => {setAddToCart(addToCart + 1)}}>Add to cart</button>
         </div>
       ))}
     </div>
